@@ -41,7 +41,7 @@ Abre una terminal y ejecuta:
 
 ```bash
 git clone https://github.com/CrisTristan/carrito_compras_backend_haskell.git
-cd carrito-backend
+cd carrito_compras_backend_haskell
 ```
 
 ## 3. Compilar el proyecto
@@ -94,7 +94,7 @@ stack test
 
 ```bash
 git clone https://github.com/CrisTristan/carrito_compras_backend_haskell.git
-cd carrito-backend
+cd carrito_compras_backend_haskell
 stack build
 stack run
 ```
